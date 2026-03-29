@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر شدات بوبجي | شحن شدات UC ومجوهرات فري فاير في العراق</title>
+    <meta name="description" content="المتجر الأول في العراق لشحن شدات بوبجي (UC) ومجوهرات فري فاير. شحن فوري وآمن عبر الأيدي (ID) وبطاقات رصيد آسيا، زين، وكورك.">
+    <meta name="keywords" content="شحن شدات بوبجي, UC Store, شحن مجوهرات فري فاير, رصيد آسيا, رصيد زين, رصيد كورك, متجر العاب العراق, شحن شدات بالرصيد, متجر الشدات">
+    <meta name="author" content="sjchv">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://t.me/sjchv">
+    <meta property="og:title" content="متجر شدات بوبجي | شحن فوري ومضمون">
+    <meta property="og:description" content="اشحن شداتك الآن بأفضل الأسعار في العراق. تسليم فوري وتلقائي عبر الأيدي (ID).">
+    <meta property="og:image" content="https://w7.pngwing.com/pngs/144/813/png-transparent-pubg-mobile-helmet-level-3-game-equipment-thumbnail.png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #0a0a0a;
+            color: #fff;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://w0.peakpx.com/wallpaper/52/831/HD-wallpaper-pubg-mobile-season-14-pubg-mobile-games-pubg.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-gradient {
+            background: linear-gradient(145deg, #1a1a1a, #2a2a2a);
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+        }
+        .card-gradient:hover {
+            transform: translateY(-10px);
+            border-color: #f59e0b;
+            box-shadow: 0 10px 20px rgba(245, 158, 11, 0.2);
+        }
+        .btn-gold {
+            background: linear-gradient(to right, #f59e0b, #d97706);
+            color: #000;
+            font-weight: bold;
+        }
+        .btn-gold:hover {
+            background: linear-gradient(to right, #d97706, #b45309);
+        }
+        .animate-pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .7; }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Header -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <div class="flex items-center gap-1 bg-amber-500 rounded-full px-3 py-1 shadow-lg shadow-amber-500/20">
+                <img src="https://w7.pngwing.com/pngs/144/813/png-transparent-pubg-mobile-helmet-level-3-game-equipment-thumbnail.png" alt="Helmet" class="w-7 h-7 object-contain">
+                <span class="text-black font-black text-xl">UC</span>
+            </div>
+            <h1 class="text-xl font-black tracking-tight">متجر <span class="text-amber-500">الشدات</span></h1>
+        </div>
+        <div class="hidden md:flex gap-6 text-sm font-bold">
+            <a href="#home" class="hover:text-amber-500 transition">الرئيسية</a>
+            <a href="#pubg" class="hover:text-amber-500 transition">بوبجي</a>
+            <a href="#freefire" class="hover:text-amber-500 transition">فري فاير</a>
+            <a href="#tiktok" class="hover:text-amber-500 transition">ترويج تيك توك</a>
+            <a href="#credit" class="hover:text-amber-500 transition">رصيد موبايل</a>
+            <a href="#how-to" class="hover:text-amber-500 transition">كيفية الشراء</a>
+        </div>
+        <a href="https://t.me/sjchv" class="btn-gold px-6 py-2 rounded-full text-sm">شحن فوري</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center pt-20 px-4">
+        <div class="max-w-4xl text-center">
+            <span class="inline-block px-4 py-1 bg-amber-500/20 text-amber-500 rounded-full text-sm font-bold mb-4 border border-amber-500/30">موثق وسريع</span>
+            <h2 class="text-4xl md:text-7xl font-black mb-6 leading-tight">اشحن شداتك الآن<br><span class="text-amber-500 italic">بأفضل الأسعار</span></h2>
+            <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto">المتجر الأول في الوطن العربي لشحن شدات بوبجي موبايل. تسليم فوري وتلقائي عبر الأيدي (ID) فقط.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#packages" class="btn-gold px-8 py-4 rounded-xl text-lg flex items-center justify-center gap-2 group">
+                    تصفح العروض
+                    <i class="fas fa-arrow-left group-hover:-translate-x-1 transition"></i>
+                </a>
+                <a href="#how-to" class="bg-white/10 hover:bg-white/20 px-8 py-4 rounded-xl text-lg flex items-center justify-center gap-2 transition">
+                    كيفية الشحن؟
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-20 bg-zinc-900 px-4">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="text-center p-6 rounded-2xl bg-black/30 border border-white/5">
+                <div class="w-16 h-16 bg-amber-500/10 text-amber-500 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">تسليم فوري</h3>
+                <p class="text-gray-400">تصلك الشدات في غضون ثوانٍ من إتمام عملية الدفع.</p>
+            </div>
+            <div class="text-center p-6 rounded-2xl bg-black/30 border border-white/5">
+                <div class="w-16 h-16 bg-blue-500/10 text-blue-500 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">أمان كامل</h3>
+                <p class="text-gray-400">نستخدم طرق رسمية وآمنة 100% ولا نطلب كلمة سر حسابك.</p>
+            </div>
+            <div class="text-center p-6 rounded-2xl bg-black/30 border border-white/5">
+                <div class="w-16 h-16 bg-green-500/10 text-green-500 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">دعم 24/7</h3>
+                <p class="text-gray-400">فريق الدعم الفني متواجد دائماً لمساعدتك في أي وقت.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PUBG Packages Section -->
+    <section id="pubg" class="py-24 px-4 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-black mb-4">شدات بوبجي موبايل</h2>
+                <p class="text-gray-500 italic">شحن فوري ومضمون عبر الأيدي</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Package 1 -->
+                <div class="card-gradient rounded-3xl p-6 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 mb-4 animate-pulse-slow">
+                        <img src="https://w7.pngwing.com/pngs/423/840/png-transparent-pubg-mobile-unknown-cash-in-game-currency-thumbnail.png" alt="UC" class="w-full h-full object-contain">
+                    </div>
+                    <h3 class="text-2xl font-black mb-1">60 UC</h3>
+                    <p class="text-amber-500 font-bold text-lg mb-4">1,750 د.ع</p>
+                    <ul class="text-sm text-gray-400 mb-6 space-y-2">
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>شحن عبر الـ ID</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>تسليم خلال 10 دقائق</li>
+                    </ul>
+                    <button onclick="order('بوبجي 60 UC', '1,750 د.ع')" class="w-full bg-white/5 hover:bg-blue-500 hover:text-white py-3 rounded-xl font-bold transition flex items-center justify-center gap-2 group">
+                        <i class="fab fa-telegram-plane group-hover:scale-110 transition"></i>
+                        اطلب الآن
+                    </button>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="card-gradient rounded-3xl p-6 flex flex-col items-center text-center border-amber-500/50 relative">
+                    <div class="absolute -top-4 bg-amber-500 text-black px-4 py-1 rounded-full text-xs font-bold uppercase">الأكثر طلباً</div>
+                    <div class="w-20 h-20 mb-4 animate-pulse-slow">
+                        <img src="https://w7.pngwing.com/pngs/423/840/png-transparent-pubg-mobile-unknown-cash-in-game-currency-thumbnail.png" alt="UC" class="w-full h-full object-contain">
+                    </div>
+                    <h3 class="text-2xl font-black mb-1">325 UC</h3>
+                    <p class="text-amber-500 font-bold text-lg mb-4">7,000 د.ع</p>
+                    <ul class="text-sm text-gray-400 mb-6 space-y-2">
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>شحن عبر الـ ID</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>تسليم خلال 10 دقائق</li>
+                    </ul>
+                    <button onclick="order('بوبجي 325 UC', '7,000 د.ع')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-xl font-bold transition flex items-center justify-center gap-2 group shadow-lg shadow-blue-500/20">
+                        <i class="fab fa-telegram-plane group-hover:scale-110 transition"></i>
+                        اطلب الآن
+                    </button>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="card-gradient rounded-3xl p-6 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 mb-4 animate-pulse-slow">
+                        <img src="https://w7.pngwing.com/pngs/423/840/png-transparent-pubg-mobile-unknown-cash-in-game-currency-thumbnail.png" alt="UC" class="w-full h-full object-contain">
+                    </div>
+                    <h3 class="text-2xl font-black mb-1">660 UC</h3>
+                    <p class="text-amber-500 font-bold text-lg mb-4">13,500 د.ع</p>
+                    <ul class="text-sm text-gray-400 mb-6 space-y-2">
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>شحن عبر الـ ID</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>تسليم خلال 10 دقائق</li>
+                    </ul>
+                    <button onclick="order('بوبجي 660 UC', '13,500 د.ع')" class="w-full bg-white/5 hover:bg-blue-500 hover:text-white py-3 rounded-xl font-bold transition flex items-center justify-center gap-2 group">
+                        <i class="fab fa-telegram-plane group-hover:scale-110 transition"></i>
+                        اطلب الآن
+                    </button>
+                </div>
+
+                <!-- Package 4 -->
+                <div class="card-gradient rounded-3xl p-6 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 mb-4 animate-pulse-slow">
+                        <img src="https://w7.pngwing.com/pngs/423/840/png-transparent-pubg-mobile-unknown-cash-in-game-currency-thumbnail.png" alt="UC" class="w-full h-full object-contain">
+                    </div>
+                    <h3 class="text-2xl font-black mb-1">1800 UC</h3>
+                    <p class="text-amber-500 font-bold text-lg mb-4">34,000 د.ع</p>
+                    <ul class="text-sm text-gray-400 mb-6 space-y-2">
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>شحن عبر الـ ID</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>تسليم خلال 10 دقائق</li>
+                    </ul>
+                    <button onclick="order('بوبجي 1800 UC', '34,000 د.ع')" class="w-full bg-white/5 hover:bg-blue-500 hover:text-white py-3 rounded-xl font-bold transition flex items-center justify-center gap-2 group">
+                        <i class="fab fa-telegram-plane group-hover:scale-110 transition"></i>
+                        اطلب الآن
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Fire Section -->
+    <section id="freefire" class="py-24 px-4 bg-zinc-900/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-black mb-4 text-orange-500">مجوهرات فري فاير</h2>
+                <p class="text-gray-500 italic">شحن فوري عبر الأيدي (ID)</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- FF 1 -->
+                <div class="card-gradient rounded-3xl p-6 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 mb-4">
+                        <img src="https://w7.pngwing.com/pngs/388/312/png-transparent-free-fire-diamond-thumbnail.png" alt="FF" class="w-full h-full object-contain">
+                    </div>
+                    <h3 class="text-2xl font-black mb-1">110 مجوهرة</h3>
+                    <p class="text-orange-500 font-bold text-lg mb-4">1,500 د.ع</p>
+                    <button onclick="order('فري فاير 110 مجوهرة', '1,500 د.ع', false)" class="w-full bg-white/5 hover:bg-orange-500 hover:text-black py-3 rounded-xl font-bold transition">اطلب الآن</button>
+                </div>
+                <!-- FF 2 -->
+                <div class="card-gradient rounded-3xl p-6 flex flex-col items-center text-center border-orange-500/30">
+                    <div class="w-20 h-20 mb-4">
+                        <img src="https://w7.pngwing.com/pngs/388/312/png-transparent-free-fire-diamond-thumbnail.png" alt="FF" class="w-full h-full object-contain">
+                    </div>
+                    <h3 class="text-2xl font-black mb-1">231 مجوهرة</h3>
+                    <p class="text-orange-500 font-bold text-lg mb-4">3,000 د.ع</p>
+                    <button onclick="order('فري فاير 231 مجوهرة', '3,000 د.ع', false)" class="w-full bg-orange-500 text-black py-3 rounded-xl font-bold transition">اطلب الآن</button>
+                </div>
+                <!-- FF 3 -->
+                <div class="card-gradient rounded-3xl p-6 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 mb-4">
+                        <img src="https://w7.pngwing.com/pngs/388/312/png-transparent-free-fire-diamond-thumbnail.png" alt="FF" class="w-full h-full object-contain">
+                    </div>
+                    <h3 class="text-2xl font-black mb-1">583 مجوهرة</h3>
+                    <p class="text-orange-500 font-bold text-lg mb-4">7,250 د.ع</p>
+                    <button onclick="order('فري فاير 583 مجوهرة', '7,250 د.ع', false)" class="w-full bg-white/5 hover:bg-orange-500 hover:text-black py-3 rounded-xl font-bold transition">اطلب الآن</button>
+                </div>
+                <!-- FF 4 -->
+                <div class="card-gradient rounded-3xl p-6 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 mb-4">
+                        <img src="https://w7.pngwing.com/pngs/388/312/png-transparent-free-fire-diamond-thumbnail.png" alt="FF" class="w-full h-full object-contain">
+                    </div>
+                    <h3 class="text-2xl font-black mb-1">1188 مجوهرة</h3>
+                    <p class="text-orange-500 font-bold text-lg mb-4">14,500 د.ع</p>
+                    <button onclick="order('فري فاير 1188 مجوهرة', '14,500 د.ع', false)" class="w-full bg-white/5 hover:bg-orange-500 hover:text-black py-3 rounded-xl font-bold transition">اطلب الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TikTok Promotion Section -->
+    <section id="tiktok" class="py-24 px-4 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-black mb-4 text-pink-500">تيك توك (ترويج وشحن)</h2>
+                <p class="text-gray-400 italic">شحن عملات، متابعين، لايكات، ومشاهدات - <span class="text-pink-400 font-bold">تسليم فوري وآمن</span></p>
+            </div>
+
+            <!-- TikTok Coins Section -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-black mb-8 flex items-center gap-3">
+                    <i class="fas fa-coins text-yellow-500"></i>
+                    شحن عملات تيك توك
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Coins 1 -->
+                    <div class="card-gradient rounded-3xl p-6 text-center border-yellow-500/20">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 text-2xl">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h4 class="text-xl font-black mb-1">100 عملة</h4>
+                        <p class="text-yellow-500 font-bold mb-4">2,000 د.ع</p>
+                        <button onclick="order('شحن 100 عملة تيك توك', '2,000 د.ع', false)" class="w-full bg-yellow-500 text-black py-2 rounded-xl font-bold hover:bg-yellow-600 transition">اطلب الآن</button>
+                    </div>
+                    <!-- Coins 2 -->
+                    <div class="card-gradient rounded-3xl p-6 text-center border-yellow-500/20">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 text-2xl">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h4 class="text-xl font-black mb-1">500 عملة</h4>
+                        <p class="text-yellow-500 font-bold mb-4">9,500 د.ع</p>
+                        <button onclick="order('شحن 500 عملة تيك توك', '9,500 د.ع', false)" class="w-full bg-yellow-500 text-black py-2 rounded-xl font-bold hover:bg-yellow-600 transition">اطلب الآن</button>
+                    </div>
+                    <!-- Coins 3 -->
+                    <div class="card-gradient rounded-3xl p-6 text-center border-yellow-500/20">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 text-2xl">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h4 class="text-xl font-black mb-1">1000 عملة</h4>
+                        <p class="text-yellow-500 font-bold mb-4">18,500 د.ع</p>
+                        <button onclick="order('شحن 1000 عملة تيك توك', '18,500 د.ع', false)" class="w-full bg-yellow-500 text-black py-2 rounded-xl font-bold hover:bg-yellow-600 transition">اطلب الآن</button>
+                    </div>
+                    <!-- Coins 4 -->
+                    <div class="card-gradient rounded-3xl p-6 text-center border-yellow-500/20">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-yellow-500/10 rounded-full flex items-center justify-center text-yellow-500 text-2xl">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h4 class="text-xl font-black mb-1">2000 عملة</h4>
+                        <p class="text-yellow-500 font-bold mb-4">36,000 د.ع</p>
+                        <button onclick="order('شحن 2000 عملة تيك توك', '36,000 د.ع', false)" class="w-full bg-yellow-500 text-black py-2 rounded-xl font-bold hover:bg-yellow-600 transition">اطلب الآن</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TikTok Promotion Section -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-black mb-8 flex items-center gap-3">
+                    <i class="fas fa-chart-line text-pink-500"></i>
+                    ترويج (رشق) تيك توك
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Followers -->
+                <div class="card-gradient rounded-3xl p-8 border-pink-500/20 text-center">
+                    <div class="w-20 h-20 bg-pink-500/10 text-pink-500 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4">متابعين تيك توك</h3>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">1000 متابع</span>
+                            <span class="text-pink-500 font-black">5,000 د.ع</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">5000 متابع</span>
+                            <span class="text-pink-500 font-black">20,000 د.ع</span>
+                        </div>
+                    </div>
+                    <button onclick="order('1000 متابع تيك توك', '5,000 د.ع', true, 'رابط الحساب أو اليوزر')" class="w-full bg-pink-600 hover:bg-pink-700 text-white py-3 rounded-xl font-bold transition">اطلب الآن</button>
+                </div>
+
+                <!-- Likes -->
+                <div class="card-gradient rounded-3xl p-8 border-red-500/20 text-center">
+                    <div class="w-20 h-20 bg-red-500/10 text-red-500 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4">لايكات تيك توك</h3>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">1000 لايك</span>
+                            <span class="text-red-500 font-black">2,500 د.ع</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">5000 لايك</span>
+                            <span class="text-red-500 font-black">10,000 د.ع</span>
+                        </div>
+                    </div>
+                    <button onclick="order('1000 لايك تيك توك', '2,500 د.ع', true, 'رابط الفيديو أو اليوزر')" class="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded-xl font-bold transition">اطلب الآن</button>
+                </div>
+
+                <!-- Views -->
+                <div class="card-gradient rounded-3xl p-8 border-blue-500/20 text-center">
+                    <div class="w-20 h-20 bg-blue-500/10 text-blue-500 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4">مشاهدات تيك توك</h3>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">10,000 مشاهدة</span>
+                            <span class="text-blue-500 font-black">1,000 د.ع</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">50,000 مشاهدة</span>
+                            <span class="text-blue-500 font-black">4,000 د.ع</span>
+                        </div>
+                    </div>
+                    <button onclick="order('10,000 مشاهدة تيك توك', '1,000 د.ع', true, 'رابط الفيديو أو اليوزر')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-xl font-bold transition">اطلب الآن</button>
+                </div>
+            </div>
+            <!-- Extra info -->
+            <p class="text-center text-gray-500 text-sm mt-12 italic border-t border-white/5 pt-8">
+                * ملاحظة: شحن العملات يتم عبر الأيدي (ID)، أما الترويج فيحتاج فقط رابط الحساب أو اليوزر.
+            </p>
+        </div>
+    </section>
+
+    <!-- Mobile Credit Section -->
+    <section id="credit" class="py-24 px-4 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-black mb-4 text-green-500">بطاقات رصيد موبايل</h2>
+                <p class="text-gray-500 italic">آسيا، زين، كورك - تسليم فوري للرمز</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Asiacell -->
+                <div class="card-gradient rounded-3xl p-8 border-red-500/20">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 bg-red-600 rounded-2xl flex items-center justify-center text-3xl font-bold">A</div>
+                        <h3 class="text-2xl font-black">آسيا سيل</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">5,000 د.ع</span>
+                            <button onclick="order('رصيد آسيا 5000', '5,500 د.ع', false)" class="text-red-500 font-black hover:underline text-sm">اطلب (5,500 د.ع)</button>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">10,000 د.ع</span>
+                            <button onclick="order('رصيد آسيا 10000', '11,000 د.ع', false)" class="text-red-500 font-black hover:underline text-sm">اطلب (11,000 د.ع)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zain -->
+                <div class="card-gradient rounded-3xl p-8 border-zinc-500/20">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 bg-black border border-white/10 rounded-2xl flex items-center justify-center text-3xl font-bold">Z</div>
+                        <h3 class="text-2xl font-black">زين العراق</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">5,000 د.ع</span>
+                            <button onclick="order('رصيد زين 5000', '5,500 د.ع', false)" class="text-zinc-400 font-black hover:underline text-sm">اطلب (5,500 د.ع)</button>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">10,000 د.ع</span>
+                            <button onclick="order('رصيد زين 10000', '11,000 د.ع', false)" class="text-zinc-400 font-black hover:underline text-sm">اطلب (11,000 د.ع)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Korek -->
+                <div class="card-gradient rounded-3xl p-8 border-yellow-500/20">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 bg-yellow-500 text-black rounded-2xl flex items-center justify-center text-3xl font-bold">K</div>
+                        <h3 class="text-2xl font-black">كورك تيليكوم</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">5,000 د.ع</span>
+                            <button onclick="order('رصيد كورك 5000', '5,500 د.ع', false)" class="text-yellow-500 font-black hover:underline text-sm">اطلب (5,500 د.ع)</button>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-white/5 rounded-xl">
+                            <span class="font-bold">10,000 د.ع</span>
+                            <button onclick="order('رصيد كورك 10000', '11,000 د.ع', false)" class="text-yellow-500 font-black hover:underline text-sm">اطلب (11,000 د.ع)</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-to" class="py-24 px-4 bg-zinc-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-black mb-12 text-center">خطوات الشحن البسيطة</h2>
+            <div class="space-y-8">
+                <div class="flex items-start gap-6">
+                    <div class="w-12 h-12 rounded-full bg-amber-500 text-black flex-shrink-0 flex items-center justify-center font-bold text-xl">1</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">اختر الباقة المناسبة</h4>
+                        <p class="text-gray-400">تصفح قائمة العروض واختر كمية الشدات التي ترغب بشحنها.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-6">
+                    <div class="w-12 h-12 rounded-full bg-amber-500 text-black flex-shrink-0 flex items-center justify-center font-bold text-xl">2</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">أدخل الـ ID الخاص بك</h4>
+                        <p class="text-gray-400">سوف نقوم بطلب الـ ID الخاص بك عند التواصل معنا لإرسال الشدات مباشرة.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-6">
+                    <div class="w-12 h-12 rounded-full bg-amber-500 text-black flex-shrink-0 flex items-center justify-center font-bold text-xl">3</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">استلم شداتك فوراً</h4>
+                        <p class="text-gray-400">بمجرد تأكيد الدفع، سيتم شحن حسابك في أقل من 10 دقائق.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-24 px-4 bg-black relative overflow-hidden">
+        <div class="max-w-5xl mx-auto bg-gradient-to-r from-amber-600 to-amber-400 rounded-[3rem] p-10 md:p-20 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-black text-black mb-6">هل لديك أي استفسار؟</h2>
+            <p class="text-black/80 text-lg mb-10 font-bold">نحن متواجدون للرد على جميع تساؤلاتكم عبر التلجرام</p>
+            <a href="https://t.me/sjchv" class="inline-flex items-center gap-3 bg-black text-white px-10 py-5 rounded-2xl text-xl font-black hover:scale-105 transition shadow-2xl">
+                <i class="fab fa-telegram-plane text-2xl"></i>
+                تواصل معنا الآن
+            </a>
+        </div>
+        <!-- Decorative elements -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl translate-x-1/2 translate-y-1/2"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 border-t border-white/5 bg-zinc-950">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <div class="flex items-center gap-1 bg-amber-500 rounded-full px-2 py-0.5 shadow-lg shadow-amber-500/20 scale-90">
+                    <img src="https://w7.pngwing.com/pngs/144/813/png-transparent-pubg-mobile-helmet-level-3-game-equipment-thumbnail.png" alt="Helmet" class="w-5 h-5 object-contain">
+                    <span class="text-black font-black text-sm">UC</span>
+                </div>
+                <span class="text-lg font-black">متجر <span class="text-amber-500">الشدات</span></span>
+            </div>
+            <p class="text-gray-500 text-sm">© 2026 جميع الحقوق محفوظة لمتجر الشدات.</p>
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-amber-500 hover:text-black transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-amber-500 hover:text-black transition"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-amber-500 hover:text-black transition"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Telegram Button -->
+    <a href="https://t.me/sjchv" class="fixed bottom-6 right-6 w-14 h-14 bg-blue-500 rounded-full flex items-center justify-center text-white text-3xl shadow-2xl z-[100] hover:scale-110 transition-transform animate-bounce">
+        <i class="fab fa-telegram-plane"></i>
+    </a>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="fixed inset-0 z-[200] hidden flex items-center justify-center p-4 bg-black/90 backdrop-blur-md">
+        <div id="modalContainer" class="bg-zinc-900 border border-white/10 w-full max-w-md rounded-[2.5rem] p-8 shadow-2xl transition-all duration-500 transform scale-95 opacity-0">
+            <div class="text-center mb-8">
+                <div id="modalIconBox" class="w-20 h-20 bg-blue-500/10 text-blue-500 rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl shadow-inner">
+                    <i id="modalIcon" class="fas fa-id-card"></i>
+                </div>
+                <h3 id="modalTitle" class="text-2xl font-black mb-2">إكمال الطلب</h3>
+                <div id="modalPackageBadge" class="inline-block px-4 py-1 rounded-full text-xs font-bold bg-white/5 text-gray-400 mb-4 border border-white/10">
+                    <span id="modalPackageInfo"></span>
+                </div>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="relative">
+                    <label id="playerIdLabel" class="block text-sm font-bold text-gray-400 mb-3 mr-1">أدخل البيانات المطلوبة:</label>
+                    <div class="relative group">
+                        <textarea id="playerId" rows="1" 
+                            class="w-full bg-black/50 border-2 border-white/10 rounded-xl px-4 py-3 focus:border-blue-500 focus:outline-none transition-all text-right font-bold text-lg placeholder:text-gray-600 resize-none overflow-hidden"
+                            placeholder=""></textarea>
+                        <div id="inputFocusBar" class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-1 bg-blue-500 rounded-full transition-all duration-300 group-focus-within:w-full"></div>
+                    </div>
+                    <p id="modalHint" class="text-[10px] text-gray-500 mt-2 mr-2 italic">سيتم توجيهك مباشرة للتلجرام بعد الضغط على الإرسال.</p>
+                </div>
+
+                <button id="submitBtn" onclick="submitOrder()" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-5 rounded-2xl font-black text-xl transition-all flex items-center justify-center gap-3 shadow-xl shadow-blue-600/20 active:scale-95 group">
+                    <span>إرسال الطلب الآن</span>
+                    <i class="fab fa-telegram-plane text-2xl group-hover:translate-x-[-5px] group-hover:translate-y-[-2px] transition-transform"></i>
+                </button>
+                
+                <button onclick="closeModal()" class="w-full text-gray-500 hover:text-white py-2 font-bold transition text-sm">تراجع وإلغاء</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed top-10 left-1/2 -translate-x-1/2 z-[300] hidden">
+        <div class="bg-blue-600 text-white px-6 py-3 rounded-2xl shadow-2xl flex items-center gap-3 animate-bounce">
+            <i class="fas fa-check-circle"></i>
+            <span id="toastMsg" class="font-bold">تم نسخ تفاصيل الطلب!</span>
+        </div>
+    </div>
+
+    <script>
+        let currentPackage = "";
+        let currentPrice = "";
+        let currentIdLabel = "الأيدي (ID)";
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMsg').innerText = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3000);
+        }
+
+        function order(packageName, price, requiresId = true, idLabel = "الأيدي (ID)") {
+            currentPackage = packageName;
+            currentPrice = price;
+            currentIdLabel = idLabel;
+            
+            const modal = document.getElementById('orderModal');
+            const container = document.getElementById('modalContainer');
+            const iconBox = document.getElementById('modalIconBox');
+            const icon = document.getElementById('modalIcon');
+            const submitBtn = document.getElementById('submitBtn');
+            const focusBar = document.getElementById('inputFocusBar');
+            const input = document.getElementById('playerId');
+
+            if (requiresId) {
+                // ضبط نصوص النافذة
+                document.getElementById('modalPackageInfo').innerText = `${packageName} | ${price}`;
+                document.getElementById('playerIdLabel').innerText = `أدخل ${idLabel}:`;
+                input.placeholder = "";
+                
+                // تغيير الثيم حسب نوع الطلب
+                const isTiktok = packageName.includes('تيك توك');
+                if (isTiktok) {
+                    icon.className = "fas fa-bolt";
+                    iconBox.className = "w-20 h-20 bg-pink-500/10 text-pink-500 rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl shadow-inner";
+                    submitBtn.className = "w-full bg-pink-600 hover:bg-pink-700 text-white py-5 rounded-2xl font-black text-xl transition-all flex items-center justify-center gap-3 shadow-xl shadow-pink-600/20 active:scale-95 group";
+                    focusBar.className = "absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-1 bg-pink-500 rounded-full transition-all duration-300 group-focus-within:w-full";
+                    input.classList.remove('focus:border-blue-500');
+                    input.classList.add('focus:border-pink-500');
+                } else {
+                    icon.className = "fas fa-id-card";
+                    iconBox.className = "w-20 h-20 bg-blue-500/10 text-blue-500 rounded-2xl flex items-center justify-center mx-auto mb-6 text-3xl shadow-inner";
+                    submitBtn.className = "w-full bg-blue-600 hover:bg-blue-700 text-white py-5 rounded-2xl font-black text-xl transition-all flex items-center justify-center gap-3 shadow-xl shadow-blue-600/20 active:scale-95 group";
+                    focusBar.className = "absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-1 bg-blue-500 rounded-full transition-all duration-300 group-focus-within:w-full";
+                    input.classList.remove('focus:border-pink-500');
+                    input.classList.add('focus:border-blue-500');
+                }
+
+                // إظهار النافذة بحركة أنميشن
+                modal.classList.remove('hidden');
+                setTimeout(() => {
+                    container.classList.remove('scale-95', 'opacity-0');
+                    container.classList.add('scale-100', 'opacity-100');
+                    input.focus();
+                }, 10);
+            } else {
+                const isTiktokCoins = packageName.includes('عملة');
+                const message = isTiktokCoins 
+                    ? `مرحباً، أريد شحن عملات تيك توك\n \nالباقة: ${packageName}\nالسعر: ${price}\n \nيرجى تزويدي بطريقة الدفع وسأرسل لك الأيدي (ID).`
+                    : `مرحباً، أريد طلب:\n \nالمنتج: ${packageName} \nالسعر: ${price} \n \nيرجى تزويدي بطريقة الدفع.`;
+                
+                const telegramUrl = `https://t.me/sjchv?text=${encodeURIComponent(message)}`;
+                window.location.href = telegramUrl;
+                try { navigator.clipboard.writeText(message); } catch (e) {}
+            }
+        }
+
+        function closeModal() {
+            const container = document.getElementById('modalContainer');
+            container.classList.add('scale-95', 'opacity-0');
+            container.classList.remove('scale-100', 'opacity-100');
+            setTimeout(() => {
+                document.getElementById('orderModal').classList.add('hidden');
+                document.getElementById('playerId').value = "";
+            }, 300);
+        }
+
+        function submitOrder() {
+            const playerId = document.getElementById('playerId').value.trim();
+            if (!playerId) {
+                showToast(`يرجى إدخال ${currentIdLabel} أولاً!`);
+                return;
+            }
+
+            const isTiktokPromo = currentPackage.includes('متابع') || currentPackage.includes('لايك') || currentPackage.includes('مشاهدة');
+            const isTiktokCoins = currentPackage.includes('عملة');
+            
+            let serviceTitle = 'شحن شدات بوبجي';
+            if (isTiktokPromo) serviceTitle = 'ترويج تيك توك (رشق)';
+            if (isTiktokCoins) serviceTitle = 'شحن عملات تيك توك';
+
+            const message = `مرحباً، أريد ${serviceTitle}
+ 
+الخدمة: ${currentPackage} 
+السعر: ${currentPrice} 
+${currentIdLabel}:
+${playerId} 
+ 
+يرجى تزويدي بطريقة الدفع.`;
+            
+            const telegramUrl = `https://t.me/sjchv?text=${encodeURIComponent(message)}`;
+            window.location.href = telegramUrl;
+            try { navigator.clipboard.writeText(message); } catch (e) {}
+            closeModal();
+        }
+    </script>
+</body>
+</html>
